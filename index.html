@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn to build a complete student registration project one small step at a time.">
+  <title>Project Showcase | Learn by Building</title>
+
+  <!-- Bootstrap provides the responsive layout and interactive components. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons are used for navigation and step actions. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark app-navbar sticky-top">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand fw-semibold" href="#" aria-label="Project Showcase home">
+        <span class="brand-mark"><i class="bi bi-code-slash"></i></span>
+        Project Showcase
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#projectNavigation" aria-controls="projectNavigation" aria-expanded="false" aria-label="Toggle project navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="projectNavigation">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-1 py-2 py-lg-0" aria-label="Projects">
+          <button class="nav-link project-link active" type="button" data-project="project1" aria-current="page">Project 1</button>
+          <button class="nav-link project-link" type="button" data-project="project2">Project 2</button>
+          <button class="nav-link project-link" type="button" data-project="project3">Project 3</button>
+          <button class="nav-link project-link" type="button" data-project="project4">Project 4</button>
+          <button class="nav-link project-link" type="button" data-project="project5">Project 5</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="app-shell">
+    <aside class="step-sidebar d-none d-lg-flex" id="desktopSidebar" aria-label="Project lessons">
+      <div class="sidebar-inner">
+        <div class="sidebar-heading">
+          <div class="eyebrow">YOUR LEARNING PATH</div>
+          <h1 class="h5 mb-1" id="sidebarProjectTitle">Student Registration System</h1>
+          <p class="small text-secondary mb-0">Build it from scratch, one step at a time.</p>
+        </div>
+        <div class="progress-panel">
+          <div class="d-flex justify-content-between align-items-center small mb-2">
+            <span class="fw-semibold" id="progressLabel">Step 0 of 0</span>
+            <span id="progressPercent">0%</span>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Project lesson progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+          </div>
+        </div>
+        <div class="accordion lesson-accordion" id="lessonAccordion">
+          <div class="empty-lessons">
+            <i class="bi bi-journal-code"></i>
+            <p class="mb-1 fw-semibold">Your lessons will appear here</p>
+            <p class="small mb-0">The step-by-step course is being prepared.</p>
+          </div>
+        </div>
+        <div class="sidebar-footer">
+          <i class="bi bi-lightbulb me-1"></i> Small steps. Real projects.
+        </div>
+      </div>
+    </aside>
+
+    <div class="offcanvas offcanvas-start mobile-sidebar" tabindex="-1" id="mobileSidebar" aria-labelledby="mobileSidebarTitle">
+      <div class="offcanvas-header">
+        <div>
+          <div class="eyebrow">YOUR LEARNING PATH</div>
+          <h2 class="h5 mb-0" id="mobileSidebarTitle">Student Registration System</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close lessons"></button>
+      </div>
+      <div class="offcanvas-body p-0">
+        <div class="sidebar-inner">
+          <p class="small text-secondary mb-3">Build it from scratch, one step at a time.</p>
+          <div class="progress-panel">
+            <div class="d-flex justify-content-between align-items-center small mb-2">
+              <span class="fw-semibold" id="mobileProgressLabel">Step 0 of 0</span>
+              <span id="mobileProgressPercent">0%</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Project lesson progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar" id="mobileProgressBar" style="width: 0%"></div>
+            </div>
+          </div>
+          <div class="accordion lesson-accordion" id="mobileLessonAccordion">
+            <div class="empty-lessons">
+              <i class="bi bi-journal-code"></i>
+              <p class="mb-1 fw-semibold">Your lessons will appear here</p>
+              <p class="small mb-0">The step-by-step course is being prepared.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="main-content" id="mainContent" tabindex="-1">
+      <div class="mobile-lesson-bar d-lg-none">
+        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar" aria-controls="mobileSidebar">
+          <i class="bi bi-list me-1"></i> Course steps
+        </button>
+        <span class="small text-secondary" id="mobileStepCounter">Choose a lesson</span>
+      </div>
+
+      <section class="welcome-card" id="welcomeView">
+        <div class="welcome-icon"><i class="bi bi-mortarboard"></i></div>
+        <span class="badge rounded-pill text-bg-primary-subtle text-primary-emphasis mb-3">LEARN BY BUILDING</span>
+        <h2 class="display-6 fw-bold mb-3">Turn your ideas into projects.</h2>
+        <p class="lead text-secondary mx-auto mb-4">Follow a beginner-friendly, step-by-step journey to build a Student Registration System. Each lesson explains what changed, why it matters, and lets you see the result.</p>
+        <button class="btn btn-primary btn-lg" id="startProjectButton" type="button">
+          Explore Project 1 <i class="bi bi-arrow-right ms-1"></i>
+        </button>
+        <div class="welcome-meta mt-5">
+          <span><i class="bi bi-code-square"></i> HTML, CSS &amp; JavaScript</span>
+          <span><i class="bi bi-bar-chart-steps"></i> One small step at a time</span>
+          <span><i class="bi bi-phone"></i> Beginner friendly</span>
+        </div>
+      </section>
+
+      <section class="lesson-view d-none" id="lessonView" aria-live="polite">
+        <div class="lesson-header">
+          <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+            <span class="badge rounded-pill text-bg-primary-subtle text-primary-emphasis" id="lessonTechnology">LESSON</span>
+            <span class="text-secondary small" id="lessonNumber"></span>
+          </div>
+          <h2 class="display-6 fw-bold mb-2" id="lessonTitle"></h2>
+          <h3 class="section-title mt-4 mb-2"><i class="bi bi-chat-left-text"></i> What we are doing</h3>
+          <div id="lessonExplanation" class="lesson-explanation text-secondary"></div>
+        </div>
+
+        <div class="lesson-section">
+          <h3 class="section-title"><i class="bi bi-stars"></i> New code added in this step</h3>
+          <div class="code-card">
+            <div class="code-toolbar">
+              <span id="newCodeLanguage">HTML</span>
+              <button class="btn btn-sm btn-outline-light copy-button" type="button" data-copy-target="newCodeBlock"><i class="bi bi-copy me-1"></i>Copy</button>
+            </div>
+            <pre class="code-scroll"><code id="newCodeBlock" class="language-html">Lesson code will appear here.</code></pre>
+          </div>
+        </div>
+
+        <div class="lesson-section">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <h3 class="section-title mb-0"><i class="bi bi-file-earmark-code"></i> Complete code till now</h3>
+            <button class="btn btn-sm btn-outline-secondary copy-button" type="button" data-copy-target="fullCodeBlock"><i class="bi bi-copy me-1"></i>Copy</button>
+          </div>
+          <details class="full-code-details mt-3">
+            <summary>Show the complete file(s)</summary>
+            <div class="code-card mt-3">
+              <div class="code-toolbar"><span id="fullCodeLanguage">HTML</span></div>
+              <pre class="code-scroll"><code id="fullCodeBlock" class="language-html">Complete code will appear here.</code></pre>
+            </div>
+          </details>
+        </div>
+
+        <div class="lesson-section">
+          <h3 class="section-title"><i class="bi bi-window"></i> Live Output</h3>
+          <div class="preview-frame-wrap">
+            <iframe id="lessonPreview" title="Live output for this lesson" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="lesson-section why-card">
+          <h3 class="section-title"><i class="bi bi-question-circle"></i> Why we need it</h3>
+          <p class="mb-0" id="lessonWhy"></p>
+        </div>
+        <div class="lesson-section important-card">
+          <h3 class="section-title"><i class="bi bi-exclamation-circle"></i> Important points</h3>
+          <ul class="mb-0" id="lessonPoints"></ul>
+        </div>
+
+        <nav class="step-navigation" aria-label="Lesson navigation">
+          <button class="btn btn-outline-secondary" id="previousStep" type="button" disabled><i class="bi bi-arrow-left me-1"></i> Previous Step</button>
+          <button class="btn btn-primary" id="nextStep" type="button" disabled>Next Step <i class="bi bi-arrow-right ms-1"></i></button>
+        </nav>
+      </section>
+
+      <section class="coming-soon-view d-none" id="comingSoonView">
+        <div class="welcome-icon"><i class="bi bi-hourglass-split"></i></div>
+        <span class="badge rounded-pill text-bg-warning-subtle text-warning-emphasis mb-3">COMING SOON</span>
+        <h2 class="display-6 fw-bold mb-3" id="comingSoonTitle">Project 2</h2>
+        <p class="lead text-secondary">This project is on its way. For now, start building your skills with Project 1.</p>
+        <button class="btn btn-primary mt-2" type="button" data-project="project1">Go to Project 1</button>
+      </section>
+
+      <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast align-items-center text-bg-dark border-0" id="copyToast" role="status" aria-live="polite" aria-atomic="true">
+          <div class="d-flex">
+            <div class="toast-body"><i class="bi bi-check-circle me-2"></i>Code copied to clipboard.</div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

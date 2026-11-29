@@ -4,13 +4,7 @@ A multi-page learning website for building a complete Student Registration Syste
 
 ## Run locally
 
-1. Open this project folder in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html`.
-4. Select **Open with Live Server**.
-5. Use the navbar Project 1 link to open the lesson sidebar.
-
-You can also open `index.html` directly in a modern browser. Live Server is recommended for the most reliable relative-file preview behavior.
+Serve this repository root using any static HTTP server, or open the deployed GitHub Pages URL. The site uses relative paths and does not depend on a specific editor extension or development server.
 
 ## Project structure
 
@@ -24,4 +18,4 @@ You can also open `index.html` directly in a modern browser. Live Server is reco
 
 ## Add another project
 
-Create a new project data file or add a project entry to a data registry, then give the core app the matching project ID and lesson array. The lesson navigation itself is data-driven and does not need project-specific markup changes.
+Add the project lesson array to `js/projects-data.js` and connect that project ID in `js/app.js`. Lesson navigation and content are data-driven.
